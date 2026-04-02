@@ -1,70 +1,95 @@
-# Getting Started with Create React App
+# 🎵 Top 5 músicas – Frontend (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-16+-339933?logo=node.js)
+![Docker](https://img.shields.io/badge/Docker-Enabled-2496ED?logo=docker)
+![Status](https://img.shields.io/badge/Status-Active-success)
 
-## Available Scripts
+![demo](https://github.com/user-attachments/assets/2f47e293-bc3d-4051-bc04-549725ffbf4f)
 
-In the project directory, you can run:
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Aplicação web desenvolvida em React para exibição das músicas mais tocadas da dupla Tião Carreiro e Pardinho.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Este projeto faz parte da versão 2.0 do sistema original, que foi evoluído de uma aplicação monolítica em PHP para uma arquitetura desacoplada baseada em API REST, com frontend (React) e backend (Laravel).
 
-### `npm test`
+Além da visualização das músicas, a aplicação permite que usuários autenticados sugiram novos links do YouTube, sujeitos a aprovação por administradores.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🔧 Pré-requisitos
 
-### `npm run build`
+Antes de executar o projeto, é necessário ter instalado:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Node.js (versão 16 ou superior)
+- npm ou yarn
+- Backend da aplicação em execução (API Laravel)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ⚙️ Configuração
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+A aplicação consome dados de uma API. Para configurar a URL do backend, crie um arquivo `.env` na raiz do projeto com a seguinte variável:
 
-### `npm run eject`
+REACT_APP_API_URL=http://localhost:8000/api
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Ajuste o valor conforme o ambiente em que o backend estiver rodando.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🚀 Execução
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Execução local
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Clone o repositório:
 
-## Learn More
+```
+git clone https://github.com/biavitoria/top5-frontend.git
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Acesse o diretório do projeto:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```
+cd top5-frontend
+```
 
-### Code Splitting
+Instale as dependências:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```
+npm install
+```
 
-### Analyzing the Bundle Size
+Inicie a aplicação:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```
+npm start
+```
+### Execução com Docker
 
-### Making a Progressive Web App
+Caso prefira utilizar Docker, execute:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```
+docker-compose up --build
+```
 
-### Advanced Configuration
+Esse comando irá construir e iniciar a aplicação em ambiente conteinerizado.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+A aplicação estará disponível em:
 
-### Deployment
+```
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🛠️ Principais bibliotecas
 
-### `npm run build` fails to minify
+- Material UI (interface)
+- React Router DOM (roteamento)
+- Fetch API (requisições HTTP)
+- Testing Library + Jest (testes)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📌 Observações
+
+- Este projeto depende do backend para funcionamento completo
+- Certifique-se de que a API esteja ativa antes de iniciar o frontend
+- Usuários não autenticados podem apenas visualizar as músicas
+- A sugestão de músicas requer autenticação
+- Funcionalidades de aprovação e gerenciamento são restritas a administradores
+
+## 🔗 Referência
+
+Projeto original (versão 1.0):  
+https://github.com/jansenfelipe/top5-tiao-carreiro
